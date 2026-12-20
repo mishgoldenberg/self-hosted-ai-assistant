@@ -13,6 +13,10 @@
 
 ---
 
+**New to this? Follow [TUTORIAL.md](TUTORIAL.md): step by step, no coding background needed.**
+
+---
+
 ## What is this?
 
 Most AI assistants send your data to a cloud. This one doesn't — the LLM runs locally via [Ollama](https://ollama.com/), voice transcription runs locally via [Whisper](https://github.com/SYSTRAN/faster-whisper), and all persistent state lives in a single SQLite file on your machine. The only external calls are to Google's APIs (Calendar, Tasks, Gmail) and Open-Meteo for weather.

@@ -1,5 +1,6 @@
 # Core bot
 python-telegram-bot==22.7
+python-dotenv
 
 # Google APIs
 google-api-python-client==2.197.0
